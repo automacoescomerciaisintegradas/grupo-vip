@@ -1,0 +1,813 @@
+/* ==========================================================================
+   VIP COMMUNITY BRIDGE — Rota Dedicada (/grupo-vip-b/)
+   Arquitetura White-Label Mobile-First (Otimizada para Instagram WebView)
+   ========================================================================== */
+
+:root {
+  /* Superfícies */
+  --bg-canvas:      #F3EADB;
+  --bg-card:        #FBF6EC;
+  --bg-elevated:    #FFFCF6;
+  --bg-subtle:      #F6EDDD;
+  --bg-hover:       #F8F1E4;
+  --bg-footer-dark: #2E2822;
+
+  /* Bordas */
+  --border-soft:    #EDE0CB;
+  --border-strong:  #E7D9C3;
+  --border-dark:    #46402F;
+
+  /* Tipografia */
+  --text-primary:   #2E2822;
+  --text-body:      #4A4136;
+  --text-secondary: #6B5E4C;
+  --text-muted:     #8A7C68;
+  --brand-kicker:   #8A6A3C;
+  --accent-warm:    #B8763A;
+
+  /* Ação Primária (Conversão Mensageiro) */
+  --cta-bg:         #1BA65C;
+  --cta-bg-hover:   #169954;
+  --cta-lip:        #14804A;
+  --cta-text:       #FFFFFF;
+  --green-ink:      #17803D;
+  --green-bright:   #4FCC8A;
+  --badge-bg:       #EDF7F0;
+  --badge-border:   #D8E9DC;
+
+  /* Fontes */
+  --font-display:   'Archivo', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans:      'Figtree', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: var(--green-ink);
+  text-decoration: none;
+}
+
+@keyframes vipDot {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.25; }
+}
+
+@keyframes vipPulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.02); }
+}
+
+/* ---- SHELL PRINCIPAL (PRD-01) ---- */
+.vip-shell {
+  min-height: 100vh;
+  background: var(--bg-canvas);
+  display: flex;
+  justify-content: center;
+  padding: 0 0 104px;
+}
+
+.vip-card {
+  width: 100%;
+  max-width: 560px;
+  background: var(--bg-card);
+  box-shadow: 0 0 0 1px var(--border-strong), 0 24px 60px -30px rgba(74, 54, 28, 0.35);
+}
+
+/* ---- HERO & TOPBAR (PRD-01 + PRD-02) ---- */
+.vip-hero {
+  padding: 22px 22px 30px;
+  background: linear-gradient(180deg, var(--bg-elevated) 0%, var(--bg-card) 100%);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.vip-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.vip-brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.vip-brand__top {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brand-kicker);
+}
+
+.vip-brand__main {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 25px;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+.vip-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border: 1px solid var(--badge-border);
+  background: var(--badge-bg);
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.vip-status-pill__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--cta-bg);
+  animation: vipDot 1.8s ease-in-out infinite;
+}
+
+.vip-status-pill__text {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--green-ink);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.vip-h1 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(29px, 7.5vw, 34px);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  margin: 0 0 14px;
+  text-wrap: balance;
+}
+
+.vip-h1__accent {
+  color: var(--green-ink);
+}
+
+.vip-subtitle {
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0 0 18px;
+  text-wrap: pretty;
+}
+
+.vip-media-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  margin-bottom: 22px;
+  background: var(--bg-subtle);
+}
+
+.vip-media-frame img,
+.vip-media-frame svg,
+.vip-media-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.vip-unmute-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 252, 246, 0.35);
+  background: rgba(46, 40, 34, 0.86);
+  color: #FFFCF6;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.vip-unmute-btn:hover {
+  background: var(--cta-bg);
+  transform: scale(1.03);
+}
+
+.vip-unmute-btn[hidden] {
+  display: none !important;
+}
+
+/* ---- BOTÃO CTA TÁTIL 3D ---- */
+.vip-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 19px 20px;
+  background: var(--cta-bg);
+  color: var(--cta-text);
+  border-radius: 14px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  text-align: center;
+  box-shadow: 0 6px 0 0 var(--cta-lip);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+  cursor: pointer;
+}
+
+.vip-cta-btn:hover {
+  background: var(--cta-bg-hover);
+  color: var(--cta-text);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 0 var(--cta-lip);
+}
+
+.vip-cta-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 0 var(--cta-lip);
+}
+
+.vip-cta-btn svg {
+  flex-shrink: 0;
+}
+
+.vip-microcopy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 13px 0 0;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* ---- AVISO SOBRE O GRUPO ---- */
+.vip-group-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.vip-group-note[hidden] {
+  display: none !important;
+}
+
+.vip-group-note__tag {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #FFFFFF;
+  background: var(--accent-warm);
+  padding: 5px 9px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.vip-group-note__text {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* ---- MATRIZ 2x2 DE PILARES (PRD-04) ---- */
+.vip-perks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border-soft);
+}
+
+.vip-perk {
+  background: var(--bg-card);
+  padding: 20px 18px;
+}
+
+.vip-perk__stat {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--accent-warm);
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.vip-perk__label {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+/* ---- CATÁLOGO DE PRODUTOS ---- */
+.vip-catalog {
+  border-top: 1px solid var(--border-soft);
+}
+
+.vip-catalog .vip-section-head {
+  border-top: 0;
+}
+
+.vip-product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: 0 22px 34px;
+}
+
+.vip-product-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  background: var(--bg-elevated);
+}
+
+.vip-product-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: var(--bg-subtle);
+}
+
+.vip-product-card__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 14px;
+}
+
+.vip-product-card__title {
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.vip-product-card__price {
+  color: var(--green-ink);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.vip-product-card__description {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.vip-product-card__availability {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.vip-product-card__link,
+.vip-catalog-retry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  margin-top: 4px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--cta-bg);
+  color: var(--cta-text);
+  font: 700 14px var(--font-sans);
+  cursor: pointer;
+}
+
+.vip-product-card__link:hover,
+.vip-catalog-retry:hover {
+  background: var(--cta-bg-hover);
+  color: var(--cta-text);
+}
+
+.vip-catalog-status {
+  grid-column: 1 / -1;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ---- SEÇÕES GENÉRICAS ---- */
+.vip-section-head {
+  padding: 34px 22px 16px;
+  border-top: 1px solid var(--border-soft);
+}
+
+.vip-h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 25px;
+  letter-spacing: -0.02em;
+  margin: 0 0 6px;
+  color: var(--text-primary);
+}
+
+.vip-lead {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ---- CARROSSEL HORIZONTAL SCROLL-SNAP (PRD-05) ---- */
+.vip-carousel {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0 22px 34px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.vip-cat-card {
+  flex: 0 0 auto;
+  width: 220px;
+  scroll-snap-align: start;
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+}
+
+.vip-cat-card__media {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  background: var(--bg-subtle);
+}
+
+.vip-cat-card__media img,
+.vip-cat-card__media svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.vip-cat-card__body {
+  padding: 13px 14px 15px;
+}
+
+.vip-cat-card__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15.5px;
+  letter-spacing: -0.01em;
+  margin-bottom: 3px;
+  color: var(--text-primary);
+}
+
+.vip-cat-card__note {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* ---- COMO FUNCIONA EM 3 PASSOS (PRD-06) ---- */
+.vip-steps-sec {
+  padding: 34px 22px;
+  background: var(--bg-subtle);
+  border-top: 1px solid var(--border-soft);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.vip-steps-sec .vip-h2 {
+  margin-bottom: 20px;
+}
+
+.vip-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.vip-step {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.vip-step__num {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--text-primary);
+  color: var(--bg-subtle);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vip-step__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 16.5px;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+
+.vip-step__body {
+  font-size: 14.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* ---- COMBINADO DO GRUPO / REGRAS (PRD-07) ---- */
+.vip-rules-sec {
+  padding: 34px 22px;
+}
+
+.vip-rules-sec .vip-h2 {
+  margin-bottom: 18px;
+}
+
+.vip-rules {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vip-rule {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.vip-rule svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+}
+
+.vip-rule span {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-body);
+}
+
+/* ---- PERGUNTAS RÁPIDAS / FAQ (PRD-08) ---- */
+.vip-faq-sec {
+  padding: 0 22px 34px;
+}
+
+.vip-faq-sec .vip-h2 {
+  margin-bottom: 16px;
+}
+
+.vip-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vip-faq-item {
+  border: 1px solid var(--border-strong);
+  border-radius: 13px;
+  background: var(--bg-elevated);
+  overflow: hidden;
+}
+
+.vip-faq-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15.5px;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+  transition: background 0.15s ease;
+}
+
+.vip-faq-btn:hover {
+  background: var(--bg-hover);
+}
+
+.vip-faq-chevron {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--bg-canvas);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.18s ease;
+}
+
+.vip-faq-item.is-open .vip-faq-chevron {
+  transform: rotate(180deg);
+}
+
+.vip-faq-ans {
+  display: none;
+  padding: 0 16px 16px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.vip-faq-item.is-open .vip-faq-ans {
+  display: block;
+}
+
+/* ---- FECHAMENTO EM ALTO CONTRASTE (PRD-09) ---- */
+.vip-closing {
+  padding: 36px 22px 40px;
+  background: var(--bg-footer-dark);
+  color: var(--bg-subtle);
+}
+
+.vip-closing__title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+  text-wrap: balance;
+}
+
+.vip-closing__accent {
+  color: var(--green-bright);
+}
+
+.vip-closing__sub {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #C9BCA6;
+  margin: 0 0 22px;
+}
+
+.vip-disclaimer {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-dark);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #9C907C;
+}
+
+.vip-more-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--green-bright);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vip-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-dark);
+  font-size: 13px;
+}
+
+.vip-footer-links a {
+  color: var(--green-bright);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---- STICKY PILL CTA PÓS-DOBRA (PRD-10) ---- */
+.vip-sticky-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  padding: 12px 16px 16px;
+  background: linear-gradient(180deg, rgba(243, 234, 219, 0) 0%, rgba(243, 234, 219, 0.92) 45%, var(--bg-canvas) 100%);
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.vip-sticky-bar.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vip-sticky-bar[hidden] {
+  display: none !important;
+}
+
+.vip-sticky-pill {
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  max-width: 528px;
+  padding: 17px 20px;
+  background: var(--cta-bg);
+  color: var(--cta-text);
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  box-shadow: 0 10px 26px -8px rgba(20, 128, 74, 0.6);
+  animation: vipPulse 2.6s ease-in-out infinite;
+}
+
+.vip-sticky-bar.is-visible .vip-sticky-pill {
+  pointer-events: auto;
+}
+
+.vip-sticky-pill:hover {
+  background: var(--cta-bg-hover);
+  color: var(--cta-text);
+}
+
+@media (max-width: 420px) {
+  .vip-topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .vip-brand__top {
+    font-size: 11px;
+  }
+
+  .vip-cta-btn {
+    padding: 17px 14px;
+    font-size: 15px;
+  }
+
+  .vip-sticky-pill {
+    padding: 15px 14px;
+    font-size: 14px;
+  }
+
+  .vip-product-grid {
+    grid-template-columns: 1fr;
+  }
+}

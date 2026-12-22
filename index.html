@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACI — O Futuro da Criação de Conteúdo com IA</title>
+  <meta name="description" content="Bem-vindo(a) ao Futuro da Criação de Conteúdo com a IA que realmente faz as coisas. Otimize seus processos e automatize seu conteúdo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Facebook Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window,document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1568008424230410');
+  fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1568008424230410&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Facebook Pixel Code -->
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <div class="nav__logo">
+        <span class="logo-gradient">ACI</span>
+        <span class="logo-sub">Automações Comerciais Integradas</span>
+      </div>
+      <div class="nav__actions">
+        <a href="grupo-vip-b/" class="btn btn-primary btn-sm btn-pulse nav-vip-cta" data-vip-bridge>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.08-1.8-.19-.44-.15-1.02-.36-1.76-.75a11.3 11.3 0 0 1-4.13-4.05c-.5-.85-.79-1.79-.79-2.55 0-.9.47-1.62.86-2 .27-.27.6-.34.83-.34.2 0 .4.01.57.02.2.01.4-.05.63.46.24.53.79 1.86.86 2 .07.14.11.31.02.49-.09.19-.4.6-.62.86-.1.13-.24.2-.1.44.14.24.62 1.02 1.33 1.66.9.81 1.6 1.06 1.83 1.18.23.12.37.1.51-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.06.1.06.6-.18 1.28Z"/></svg>
+          <span>GRUPO VIP</span>
+        </a>
+        <a href="#preco" class="btn btn-outline-sm nav-start-cta">Quero comecar</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero hero--central" id="inicio">
+    <div class="hero__glow hero__glow--1"></div>
+    <div class="hero__glow hero__glow--2"></div>
+    <div class="hero__grid"></div>
+
+    <div class="hero__center-content">
+      <div class="hero__badge">
+        <span class="badge__pulse"></span>
+        +16.000 criadores utilizando automação com IA
+      </div>
+
+      <h1 class="hero__h1">
+        Bem-vindo(a) ao
+        <span class="grad">Futuro da Criação de Conteúdo!</span> 🤖✨
+      </h1>
+
+      <p class="hero__sub">
+        The AI that actually does things.
+      </p>
+
+      <!-- VIDEO WRAPPER (MP4 Oficial) -->
+      <div class="vturb-wrapper-seguro">
+        <div class="vturb-box-proporcao">
+          <video
+            id="hero-video"
+            src="https://reels.automacoescomerciais.com.br/Bem-vindo(a)%20ao%20Futuro%20da%20Cria%C3%A7%C3%A3o%20de%20Conte%C3%BAdo!%20%20The%20AI%20that%20actually%20does%20things..mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+            preload="metadata"
+          >
+            Seu navegador não suporta reprodução de vídeo.
+          </video>
+          <button type="button" class="video-unmute-btn" id="hero-unmute-btn" aria-label="Ativar o som do vídeo">
+            🔊 Clique para ativar o som
+          </button>
+        </div>
+      </div>
+
+      <!-- PROVA SOCIAL / AVATAR STACK -->
+      <div class="social-capsule">
+        <div class="avatar-stack">
+          <div class="avatar-slot">
+            <svg class="avatar-img" viewBox="0 0 24 24" fill="currentColor" style="color: #6833DC; padding: 4px;"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+          <div class="avatar-slot">
+            <svg class="avatar-img" viewBox="0 0 24 24" fill="currentColor" style="color: #D418C5; padding: 4px;"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+          <div class="avatar-slot">
+            <svg class="avatar-img" viewBox="0 0 24 24" fill="currentColor" style="color: #FF631F; padding: 4px;"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </div>
+        </div>
+        <div class="social-text">
+          <span class="green-dot"></span>
+          <span id="counter-num">1.442</span> criadores online agora
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="hero-cta-wrapper">
+        <div class="neon-stream"></div>
+        <a href="#preco" class="btn btn-primary btn-xl btn-pulse" id="hero-cta">
+          EXPERIMENTAR A IA AGORA
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="neon-stream"></div>
+      </div>
+
+      <p class="hero__fine">Teste grátis &middot; Implementação rápida &middot; Suporte 24/7</p>
+      
+      <p class="hero__motivation-text" style="margin-top: 24px; font-size: 0.85rem; opacity: 0.7; font-style: italic; max-width: 500px; margin-left: auto; margin-right: auto; line-height: 1.5;">
+        convidando mais pessoas, mais pessoas mais motivação para trazer mais conteúdo.
+      </p>
+
+      <!-- DESTAQUE GRUPO VIP NO HERO -->
+      <div class="vip-hero-spotlight" id="hero-grupo-vip">
+        <div class="vip-hero-spotlight__badge">
+          <span class="green-dot"></span>
+          COMUNIDADE OFICIAL NO WHATSAPP &middot; 100% GRATUITO
+        </div>
+        <h2 class="vip-hero-spotlight__title">
+          Faça parte do <span>Grupo VIP — Conexão Cliente</span>
+        </h2>
+        <p class="vip-hero-spotlight__desc">
+          Receba os links oficiais, avisos, oportunidades e novidades do projeto diretamente no seu WhatsApp.
+        </p>
+        <a href="grupo-vip-b/" class="btn btn-primary btn-xl btn-pulse vip-hero-spotlight__btn" data-vip-bridge>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.08-1.8-.19-.44-.15-1.02-.36-1.76-.75a11.3 11.3 0 0 1-4.13-4.05c-.5-.85-.79-1.79-.79-2.55 0-.9.47-1.62.86-2 .27-.27.6-.34.83-.34.2 0 .4.01.57.02.2.01.4-.05.63.46.24.53.79 1.86.86 2 .07.14.11.31.02.49-.09.19-.4.6-.62.86-.1.13-.24.2-.1.44.14.24.62 1.02 1.33 1.66.9.81 1.6 1.06 1.83 1.18.23.12.37.1.51-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.06.1.06.6-.18 1.28Z"/></svg>
+          ENTRAR NO GRUPO VIP GRATUITO
+        </a>
+      </div>
+
+      <!-- TRUST BADGES -->
+      <div class="trust-badges">
+        <div class="badge-box">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 6c1.4 0 2.8 1.1 2.8 2.5V11h-6V9.5C8.8 8.1 10.2 7 12 7zm0 10c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3-6H9v-2h6v2z"/></svg>
+          <div class="badge-text">COMPRA<br>SEGURA</div>
+        </div>
+        <div class="badge-box">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15l-5-5 1.41-1.41L11 14.17l7.59-7.59L20 8l-9 9z"/></svg>
+          <div class="badge-text">GARANTIA DE<br>7 DIAS</div>
+        </div>
+        <div class="badge-box">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+          <div class="badge-text">AMBIENTE<br>SEGURO</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip__track">
+      <span>&#10022; Criação Automatizada</span>
+      <span>&#10022; Inteligência Artificial</span>
+      <span>&#10022; Economize Horas</span>
+      <span>&#10022; Comunidade Ativa</span>
+      <span>&#10022; Suporte Premium</span>
+      <span>&#10022; Criação Automatizada</span>
+      <span>&#10022; Inteligência Artificial</span>
+      <span>&#10022; Economize Horas</span>
+      <span>&#10022; Comunidade Ativa</span>
+      <span>&#10022; Suporte Premium</span>
+    </div>
+  </div>
+
+  <!-- PAIN VS SOLUTION -->
+  <section class="section pain-sol" id="sobre">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">A realidade da criação de conteúdo manual</span>
+        <h2 class="sec-title">Se voce nao aguenta mais&hellip;</h2>
+      </div>
+
+      <div class="pain-sol__grid">
+        <div class="card card--pain">
+          <div class="card__head">
+            <div class="icon-bad">&#10007;</div>
+            <h3>Dificuldades atuais</h3>
+          </div>
+          <ul>
+            <li><span class="x">&#10007;</span> Gastar horas pensando em ideias de posts</li>
+            <li><span class="x">&#10007;</span> Bloqueio criativo constante na hora de escrever</li>
+            <li><span class="x">&#10007;</span> Dificuldade em manter consistencia diaria</li>
+            <li><span class="x">&#10007;</span> Perder vendas por falta de respostas rapidas</li>
+            <li><span class="x">&#10007;</span> Ter pouco engajamento por falta de posts interessantes</li>
+          </ul>
+        </div>
+
+        <div class="arrow-col">
+          <div class="arrow-circle">&#8594;</div>
+          <span>Com a ACI</span>
+        </div>
+
+        <div class="card card--sol">
+          <div class="card__head">
+            <div class="icon-good">&#10003;</div>
+            <h3>Voce sera capaz de...</h3>
+          </div>
+          <ul>
+            <li><span class="v">&#10003;</span> Gerar posts e roteiros em segundos com IA</li>
+            <li><span class="v">&#10003;</span> Ideias ilimitadas adaptadas ao seu nicho</li>
+            <li><span class="v">&#10003;</span> Consistencia perfeita sem esforco diario</li>
+            <li><span class="v">&#10003;</span> Funis automatizados que respondem e vendem</li>
+            <li><span class="v">&#10003;</span> Aumentar engajamento e visualizacoes de forma escalavel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="section results" id="resultados">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">Resultados reais</span>
+        <h2 class="sec-title">Alavanque seus <span class="grad">resultados</span> com Inteligência Artificial</h2>
+        <p class="sec-sub">economize tempo e aumente suas vendas de forma inteligente&hellip;</p>
+      </div>
+
+      <div class="results__grid">
+        <div class="res-card">
+          <div class="res-card__glow"></div>
+          <div class="res-card__n grad">10x+</div>
+          <div class="res-card__l">velocidade na criacao de posts</div>
+          <div class="res-bar"><div class="res-bar__fill" style="width:100%"></div></div>
+        </div>
+        <div class="res-card">
+          <div class="res-card__glow"></div>
+          <div class="res-card__n grad">50h+</div>
+          <div class="res-card__l">economizadas por mes</div>
+          <div class="res-bar"><div class="res-bar__fill" style="width:89%"></div></div>
+        </div>
+        <div class="res-card">
+          <div class="res-card__glow"></div>
+          <div class="res-card__n grad">3x+</div>
+          <div class="res-card__l">leads qualificados no direct</div>
+          <div class="res-bar"><div class="res-bar__fill" style="width:69%"></div></div>
+        </div>
+        <div class="res-card">
+          <div class="res-card__glow"></div>
+          <div class="res-card__n grad">100%</div>
+          <div class="res-card__l">automacao e escala digital</div>
+          <div class="res-bar"><div class="res-bar__fill" style="width:41%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR WHOM -->
+  <section class="section for-whom" id="para-quem">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">Para quem e a ACI?</span>
+        <h2 class="sec-title">Nossa solucao se adapta ao seu <span class="grad">modelo de negocio</span></h2>
+      </div>
+
+      <div class="persona-grid">
+        <div class="persona" id="persona-zero">
+          <div class="persona__icon">&#127807;</div>
+          <h3>Criadores <span class="grad">Solo</span></h3>
+          <p>Mesmo sem uma equipe de design ou copy, voce cria conteudos de nivel profissional. A IA ajuda a <strong>gerar roteiros, ideias e legendas em minutos</strong> de forma muito leve.</p>
+          <div class="persona__tag">Ideal para profissionais liberais</div>
+        </div>
+
+        <div class="persona persona--featured" id="persona-mid">
+          <div class="persona__badge">Mais popular</div>
+          <div class="persona__icon">&#128640;</div>
+          <h3><span class="grad">Agencias</span> & Freelancers</h3>
+          <p>Ganhe escala gerenciando multiplos perfis de clientes sem perder a qualidade. Voce pode <strong>produzir em lote</strong>, agilizar revisoes e automatizar tarefas burocraticas.</p>
+          <div class="persona__tag">Ideal para ganhar escala</div>
+        </div>
+
+        <div class="persona" id="persona-advanced">
+          <div class="persona__icon">&#128142;</div>
+          <h3>Empresas & <span class="grad">Negocios</span></h3>
+          <p>Automatize seu atendimento e vendas no direct do Instagram. Nossos robos ajudam a <strong>responder perguntas frequentes</strong>, capturar leads e impulsionar vendas 24 horas por dia.</p>
+          <div class="persona__tag">Ideal para marcas e e-commerce</div>
+        </div>
+      </div>
+
+      <div class="center-cta">
+        <a href="#preco" class="btn btn-primary btn-lg" id="forwho-cta">QUERO AUTOMATIZAR MEU CONTEUDO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULES -->
+  <section class="section modules" id="modulos">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">Recursos da Plataforma</span>
+        <h2 class="sec-title">Os pilares da nossa <span class="grad">Automacao Inteligente</span></h2>
+      </div>
+
+      <div class="modules__grid">
+        <div class="mod" id="module-1">
+          <div class="mod__num">01</div>
+          <h3 class="mod__title">Geracao de Ideias Inteligente</h3>
+          <p class="mod__desc">Nossa Inteligencia Artificial analisa seu nicho de mercado e gera calendarios de postagens personalizados com temas virais.</p>
+          <ul class="mod__list">
+            <li>Analise automatica de tendencias</li>
+            <li>Sugestoes de temas altamente engajantes</li>
+            <li>Calendario semanal de postagens pronto</li>
+          </ul>
+        </div>
+
+        <div class="mod" id="module-2">
+          <div class="mod__num">02</div>
+          <h3 class="mod__title">Criacao de Copy & Roteiros</h3>
+          <p class="mod__desc">Gere roteiros completos para Stories, Reels e postagens estaticas estruturados com gatilhos mentais altamente persuasivos.</p>
+          <ul class="mod__list">
+            <li>Textos focados em conversao de vendas</li>
+            <li>Ganchos magneticos para reter atencao</li>
+            <li>Fácil edicao e geracao em lote</li>
+          </ul>
+        </div>
+
+        <div class="mod" id="module-3">
+          <div class="mod__num">03</div>
+          <h3 class="mod__title">Automacao de DM & Respostas</h3>
+          <p class="mod__desc">Configure robos inteligentes para responder DMs e comentarios no Instagram no mesmo segundo, direcionando para o link de compra.</p>
+          <ul class="mod__list">
+            <li>Respostas instantaneas 24 horas por dia</li>
+            <li>Captura automatica de contatos e leads</li>
+            <li>Funil de vendas direto nas mensagens</li>
+          </ul>
+        </div>
+
+        <div class="mod" id="module-4">
+          <div class="mod__num">04</div>
+          <h3 class="mod__title">Agendamento & Postagem Facil</h3>
+          <p class="mod__desc">Agende seus posts diretamente de uma unica dashboard simplificada, economizando horas de publicacao manual.</p>
+          <ul class="mod__list">
+            <li>Postagens automaticas com IA</li>
+            <li>Melhores horarios calculados pelo sistema</li>
+            <li>Relatorios de desempenho simplificados</li>
+          </ul>
+        </div>
+
+        <div class="mod" id="module-5">
+          <div class="mod__num">05</div>
+          <h3 class="mod__title">Integracoes de Vendas</h3>
+          <p class="mod__desc">Conecte a ACI com suas plataformas de pagamento e CRMs favoritos para registrar vendas de forma automatica.</p>
+          <ul class="mod__list">
+            <li>Integracao nativa com checkouts</li>
+            <li>Notificacoes de vendas automotizadas</li>
+            <li>Sincronizacao de dados de clientes</li>
+          </ul>
+        </div>
+
+        <div class="mod mod--bonus" id="module-bonus">
+          <div class="mod__badge">&#127873; Bonus</div>
+          <div class="mod__num">+</div>
+          <h3 class="mod__title">Suporte dedicado + Comunidade</h3>
+          <p class="mod__desc">Participe de mentorias exclusivas e de uma comunidade ativa com centenas de criadores inteligentes.</p>
+          <ul class="mod__list">
+            <li>Grupo exclusivo no Telegram</li>
+            <li>Suporte 24 horas por dia por engenheiros</li>
+            <li>Atualizacoes gratuitas de recursos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials" id="depoimentos">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">Resultados dos alunos</span>
+        <h2 class="sec-title">Para quem aplica a ACI, os <span class="grad">resultados sao inevitaveis</span></h2>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi" id="testimonial-1">
+          <div class="testi__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Mal finalizei a configuracao da IA e as automacoes de DM comecaram a funcionar. Minhas conversoes no direct aumentaram muito em poucos dias. Estou chocada."</p>
+          <div class="testi__author">
+            <div class="testi__av">SP</div>
+            <div>
+              <strong>Soraya Pelisson</strong>
+              <span>Resultados imediatos no direct</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi" id="testimonial-2">
+          <div class="testi__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"A geracao de conteudo da ACI me economiza horas por dia. O engajamento com os meus clientes disparou!"</p>
+          <div class="testi__author">
+            <div class="testi__av">NB</div>
+            <div>
+              <strong>Natalia Bueno</strong>
+              <span>Engajamento multiplicado</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi testi--featured" id="testimonial-3">
+          <div class="testi__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Implementei os funis automaticos da ACI na minha empresa e triplicamos as vendas sem precisar contratar mais pessoas."</p>
+          <div class="testi__result">3x mais vendas</div>
+          <div class="testi__author">
+            <div class="testi__av">PV</div>
+            <div>
+              <strong>Paulo Vitor</strong>
+              <span>Vendas triplicadas em semanas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi" id="testimonial-4">
+          <div class="testi__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Consegui estruturar toda a minha criacao de conteudo com a IA da ACI e faturei meus primeiros 5 digitos no Instagram de forma leve!"</p>
+          <div class="testi__author">
+            <div class="testi__av">RO</div>
+            <div>
+              <strong>Rodrigo Oliveira</strong>
+              <span>Faturamento escalado no Instagram</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi" id="testimonial-5">
+          <div class="testi__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"A ACI resolveu meu bloqueio criativo de vez. Agora tenho posts e roteiros prontos em segundos e minhas vendas aumentam a cada dia."</p>
+          <div class="testi__author">
+            <div class="testi__av">SW</div>
+            <div>
+              <strong>Steffanie Warmling</strong>
+              <span>Mais vendas, menos esforco</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi" id="testimonial-6">
+          <div class="testi__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"O robo de respostas da ACI atende meus clientes instantaneamente no Direct. Eles amam a rapidez e eu amo a facilidade de vender dormindo!"</p>
+          <div class="testi__author">
+            <div class="testi__av">YR</div>
+            <div>
+              <strong>Yasmine Ribeiro</strong>
+              <span>Clientes atendidos e convertidos 24/7</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section pricing" id="preco">
+    <div class="pricing__glow"></div>
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">Investimento</span>
+        <h2 class="sec-title">Escolha a automacao perfeita para o seu <span class="grad">negocio</span></h2>
+        <p class="sec-sub">Acesso imediato apos confirmacao do pagamento</p>
+      </div>
+
+      <div class="price-card" id="pricing-card">
+        <div class="price-card__badge">&#128293; Oferta por tempo limitado</div>
+        <div class="price-card__name">ACI &mdash; Automações Comerciais Integradas (Acesso Vitalício)</div>
+        <div class="price-card__prices">
+          <div class="price-old">De <s>R$ 297</s></div>
+          <div class="price-now">
+            <span class="price-cur">R$</span>
+            <span class="price-val">97</span>
+          </div>
+          <div class="price-inst">ou 12x de <strong>R$ 9,70</strong></div>
+        </div>
+        <ul class="price-feats">
+          <li><span class="ck">&#10003;</span> Geracao ilimitada de ideias e roteiros com IA</li>
+          <li><span class="ck">&#10003;</span> Assistente de copywriter com IA integrado</li>
+          <li><span class="ck">&#10003;</span> Robo de automacao de DM e respostas de Instagram</li>
+          <li><span class="ck">&#10003;</span> Calendario editorial e agendador inteligente</li>
+          <li><span class="ck">&#10003;</span> Integracoes nativas de vendas e checkout</li>
+          <li><span class="ck">&#10003;</span> Suporte prioritario via WhatsApp</li>
+          <li><span class="ck">&#10003;</span> Acesso vitalicio a ferramenta e atualizacoes</li>
+        </ul>
+        <a href="https://wa.me/5588921567214?text=Quero%20meu%20acesso%20a%20IA" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xl btn-pulse btn-full" id="buy-cta">
+          QUERO MEU ACESSO AGORA
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="price-sec">
+          <span>&#128274; Pagamento 100% seguro</span>
+          <span>&#8617;&#65039; Garantia de 7 dias</span>
+          <span>&#9889; Acesso imediato</span>
+        </div>
+      </div>
+
+      <div class="guarantee" id="garantia">
+        <div class="guarantee__icon">&#128737;&#65039;</div>
+        <div>
+          <h3>Garantia incondicional de 7 dias</h3>
+          <p>Se por qualquer motivo voce nao ficar satisfeito, devolvemos 100% do seu dinheiro sem burocracia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DE PERFIL / BIO -->
+  <section class="section bio" id="perfil">
+    <div class="bio__glow"></div>
+    <div class="container">
+      <div class="bio__container-wrapper">
+        <div class="bio__image-section">
+          <div class="bio__main-photo-wrapper">
+            <img class="bio__main-photo" src="perfil.jpg" alt="Foto de Perfil do Autor">
+          </div>
+        </div>
+        <div class="bio__text-block">
+          <span class="bio__tag">QUEM ESTA NO COMANDO?</span>
+          <h2 class="bio__name">Liderança em Automação</h2>
+          <div class="bio__desc">
+            <p>A <strong>ACI (Automações Comerciais Integradas)</strong> foi fundada com o objetivo de revolucionar a forma como criadores e marcas se posicionam digitalmente. Desenvolvemos soluções robustas que integram Inteligência Artificial com automações de mensagens para escalar o engajamento e as vendas.</p>
+            <p>Nossa missão é eliminar o trabalho repetitivo e o bloqueio criativo, permitindo que você foque no crescimento estratégico do seu negócio, enquanto nossos robôs inteligentes e nossa IA trabalham por você 24 horas por dia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="sec-header">
+        <span class="sec-tag">Duvidas frequentes</span>
+        <h2 class="sec-title">Perguntas <span class="grad">frequentes</span></h2>
+      </div>
+
+      <div class="faq__list">
+        <div class="faq-item" id="faq-1">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Como funciona a ACI?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>A ACI e uma plataforma de Inteligencia Artificial e Automacao Comercial que gera ideias de posts, escreve roteiros de alta conversao e gerencia suas respostas e funis diretamente na DM do Instagram.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq-2">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Preciso ter conhecimentos de programacao ou IA?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Nao! A ACI foi desenvolvida para ser extremamente simples. Qualquer criador de conteudo, profissional liberal ou proprietario de empresa pode comecar a automatizar suas redes em poucos minutos.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq-3">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>O Instagram pode banir a minha conta por usar automacoes?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>De forma alguma. Nossos robos e ferramentas de DM seguem estritamente as diretrizes da API oficial do Instagram, garantindo seguranca e conformidade total para sua conta.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq-4">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Como funciona o suporte?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Oferecemos suporte prioritario dedicado atraves do WhatsApp para ajudar voce a configurar sua conta, tirar duvidas e extrair o maximo da IA.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq-5">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Como funciona a garantia de 7 dias?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Se em ate 7 dias voce achar que a ACI nao ajudou a acelerar sua criacao de conteudo ou automatizar suas vendas, basta nos enviar um e-mail ou mensagem e devolveremos 100% do valor pago.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq-6">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>Como recebo o acesso apos a compra?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            <p>Apos a confirmacao do pagamento, voce recebe os dados de acesso a plataforma ACI no seu e-mail de forma imediata.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DESTAQUE GRUPO VIP -->
+  <section class="section vip-banner-sec" id="grupo-vip">
+    <div class="container">
+      <div class="vip-banner-card" data-reveal>
+        <div class="vip-banner-card__glow"></div>
+        <div class="vip-hero-spotlight__badge">
+          <span class="green-dot"></span>
+          CONVITE OFICIAL &middot; VAGAS ABERTAS NO WHATSAPP
+        </div>
+        <h2 class="sec-title" style="margin-bottom: 14px;">
+          Entre agora no <span style="color: var(--green);">Grupo VIP — Conexão Cliente</span>
+        </h2>
+        <p class="sec-sub" style="max-width: 620px; margin: 0 auto 30px;">
+          Quer receber primeiro os links, comunicados e materiais compartilhados pela equipe da ACI? Acesse gratuitamente nossa página exclusiva do Grupo VIP.
+        </p>
+        <a href="grupo-vip-b/" class="btn btn-primary btn-xl btn-pulse" data-vip-bridge>
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.08-1.8-.19-.44-.15-1.02-.36-1.76-.75a11.3 11.3 0 0 1-4.13-4.05c-.5-.85-.79-1.79-.79-2.55 0-.9.47-1.62.86-2 .27-.27.6-.34.83-.34.2 0 .4.01.57.02.2.01.4-.05.63.46.24.53.79 1.86.86 2 .07.14.11.31.02.49-.09.19-.4.6-.62.86-.1.13-.24.2-.1.44.14.24.62 1.02 1.33 1.66.9.81 1.6 1.06 1.83 1.18.23.12.37.1.51-.06.14-.16.6-.7.76-.94.16-.24.32-.2.54-.12.22.08 1.4.66 1.64.78.24.12.4.18.46.28.06.1.06.6-.18 1.28Z"/></svg>
+          ACESSAR O GRUPO VIP AGORA
+        </a>
+        <p class="fine" style="margin-top: 16px; color: var(--text-muted); font-size: 0.84rem;">
+          Acesso rápido pelo celular ou computador &nbsp;&middot;&nbsp; Convite oficial verificado
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="final-cta__bg"></div>
+    <div class="container">
+      <div class="final-cta__inner">
+        <h2>Pronto para transformar sua criacao de conteudo em <span class="grad">escala de vendas?</span></h2>
+        <p>Mais de 16.000 criadores ja escolheram a automacao. Agora e a sua vez.</p>
+        <a href="#preco" class="btn btn-primary btn-xl btn-pulse" id="final-cta-btn">QUERO COMECAR AGORA &rarr;</a>
+        <p class="fine">&#128737;&#65039; Garantia de 7 dias &nbsp;&middot;&nbsp; &#128274; Pagamento seguro &nbsp;&middot;&nbsp; &#9889; Acesso imediato</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__logo">
+        <span class="grad" style="font-size:1.5rem;font-weight:800">ACI</span>
+        <span class="footer__sub">Automações Comerciais Integradas</span>
+      </div>
+      <p class="footer__contact" style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">
+        E-mail: <a href="mailto:suporte@automacoescomerciais.com.br" style="color: var(--grad-start); text-decoration: underline;">suporte@automacoescomerciais.com.br</a> &nbsp;&middot;&nbsp; 
+        WhatsApp: <a href="https://wa.me/5588921567214" target="_blank" rel="noopener noreferrer" style="color: var(--grad-start); text-decoration: underline;">📱 Francisco Queiroz</a> &nbsp;&middot;&nbsp;
+        <a href="grupo-vip-b/" style="color: var(--grad-start); text-decoration: underline;">Grupo VIP</a> &nbsp;&middot;&nbsp;
+        <a href="https://www.automacoescomerciais.com.br" target="_blank" rel="noopener noreferrer" style="color: var(--grad-start); text-decoration: underline;">Site</a> &nbsp;&middot;&nbsp;
+        <a href="docs/" style="color: var(--grad-start); text-decoration: underline;">Documentação</a> &nbsp;&middot;&nbsp;
+        <a href="https://github.com/automacoescomerciaisintegradas" target="_blank" rel="noopener noreferrer" style="color: var(--grad-start); text-decoration: underline;">GitHub</a>
+      </p>
+      <p class="footer__copy">&copy; Automações Comerciais Integradas! 2026 ⚙️ Todos os direitos reservados.</p>
+      <p class="footer__disc">A ACI e uma plataforma independente que ajuda criadores e empresas a otimizarem sua producao de conteudo atraves de Inteligencia Artificial.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
