@@ -334,101 +334,13 @@ a {
   color: var(--text-secondary);
 }
 
-/* ---- CATÁLOGO DE PRODUTOS ---- */
+/* ---- LINKS PARA PRODUTOS ---- */
 .vip-catalog {
   border-top: 1px solid var(--border-soft);
 }
 
 .vip-catalog .vip-section-head {
   border-top: 0;
-}
-
-.vip-product-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  padding: 0 22px 34px;
-}
-
-.vip-product-card {
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--border-strong);
-  border-radius: 16px;
-  background: var(--bg-elevated);
-}
-
-.vip-product-card__image {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  background: var(--bg-subtle);
-}
-
-.vip-product-card__body {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-  padding: 14px;
-}
-
-.vip-product-card__title {
-  color: var(--text-primary);
-  font-family: var(--font-display);
-  font-size: 16px;
-  line-height: 1.3;
-}
-
-.vip-product-card__price {
-  color: var(--green-ink);
-  font-size: 16px;
-  font-weight: 800;
-}
-
-.vip-product-card__description {
-  display: -webkit-box;
-  overflow: hidden;
-  color: var(--text-secondary);
-  font-size: 13px;
-  line-height: 1.45;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-}
-
-.vip-product-card__availability {
-  color: var(--text-muted);
-  font-size: 12px;
-}
-
-.vip-product-card__link,
-.vip-catalog-retry {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 42px;
-  margin-top: 4px;
-  padding: 10px 14px;
-  border: 0;
-  border-radius: 10px;
-  background: var(--cta-bg);
-  color: var(--cta-text);
-  font: 700 14px var(--font-sans);
-  cursor: pointer;
-}
-
-.vip-product-card__link:hover,
-.vip-catalog-retry:hover {
-  background: var(--cta-bg-hover);
-  color: var(--cta-text);
-}
-
-.vip-catalog-status {
-  grid-column: 1 / -1;
-  color: var(--text-secondary);
-  font-size: 14px;
-  line-height: 1.5;
 }
 
 /* ---- SEÇÕES GENÉRICAS ---- */
@@ -807,7 +719,4 @@ a {
     font-size: 14px;
   }
 
-  .vip-product-grid {
-    grid-template-columns: 1fr;
-  }
 }
