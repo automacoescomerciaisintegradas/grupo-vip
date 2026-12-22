@@ -385,6 +385,25 @@ a {
   background: var(--bg-elevated);
 }
 
+.vip-cat-card--link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.vip-cat-card--link:hover {
+  border-color: var(--cta-bg);
+}
+
+.vip-cat-card--link:hover .vip-cat-card__name {
+  color: var(--green-ink);
+}
+
+.vip-cat-card--link:focus-visible {
+  outline: 3px solid var(--green-ink);
+  outline-offset: 3px;
+}
+
 .vip-cat-card__media {
   position: relative;
   width: 100%;
