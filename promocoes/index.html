@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="description" content="Prepare mensagens de produtos afiliados para compartilhar no WhatsApp e Telegram." />
+  <title>Gerar Promoção | Automações Comerciais Integradas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="promo-shell">
+    <div class="promo-container">
+      <header class="promo-topbar">
+        <a class="promo-brand" href="../grupo-vip-b/" aria-label="Voltar para Grupo VIP — Conexão Cliente">
+          <span class="promo-brand__kicker">AUTOMAÇÕES COMERCIAIS INTEGRADAS</span>
+          <span class="promo-brand__name">CONEXÃO CLIENTE</span>
+        </a>
+        <a class="promo-back-link" href="../grupo-vip-b/">Voltar ao Grupo VIP</a>
+      </header>
+
+      <section class="promo-hero" aria-labelledby="page-title">
+        <p class="promo-eyebrow">FERRAMENTA PARA AFILIADOS</p>
+        <h1 id="page-title">Gerar Promoção</h1>
+        <p class="promo-hero__lead">
+          Organize links dos seus programas de afiliados e prepare mensagens para compartilhar em grupos com poucos cliques.
+        </p>
+        <p class="promo-hero__copy">
+          Afiliado, prepare sua divulgação no WhatsApp e Telegram: nesta versão, informe os dados do produto e gere a mensagem pronta para copiar.
+        </p>
+        <span class="promo-mode"><span aria-hidden="true"></span> Gerador local ativo</span>
+      </section>
+
+      <section class="integration-notice" aria-labelledby="integration-title">
+        <div class="integration-notice__icon" aria-hidden="true">i</div>
+        <div class="integration-notice__content">
+          <h2 id="integration-title">Integrações ainda não configuradas</h2>
+          <p>
+            A busca de produtos, os preços e a conversão para links afiliados dependem das APIs e credenciais de cada programa.
+            Nesta etapa, os dados são preenchidos manualmente e as mensagens são geradas neste navegador.
+          </p>
+          <div class="integration-tags" aria-label="APIs aguardando configuração">
+            <span>Shopee</span>
+            <span>Amazon</span>
+            <span>Mercado Livre</span>
+            <span>Instagram Shop</span>
+            <span>Telegram</span>
+          </div>
+          <p class="integration-notice__security">
+            Nenhuma senha ou chave é solicitada nesta página. Credenciais futuras devem ser adicionadas como Secrets no Worker Cloudflare.
+          </p>
+        </div>
+      </section>
+
+      <section class="promo-card" aria-labelledby="generator-title">
+        <div class="promo-card__heading">
+          <div>
+            <p class="promo-eyebrow">SEU PAINEL</p>
+            <h2 id="generator-title">Prepare suas ofertas</h2>
+          </div>
+          <span id="product-count" class="product-count" aria-live="polite">0/30</span>
+        </div>
+
+        <div class="link-entry">
+          <label for="product-links">Links dos produtos <span aria-hidden="true">*</span></label>
+          <textarea
+            id="product-links"
+            rows="4"
+            placeholder="Cole um link por linha. Ex.: https://www.amazon.com.br/dp/..."
+            aria-describedby="links-help"
+          ></textarea>
+          <p id="links-help" class="field-help">Até 30 links HTTPS por vez. Escolha a loja correspondente antes de adicionar.</p>
+
+          <div class="link-entry__actions">
+            <div class="field link-entry__store">
+              <label for="store-select">Loja <span aria-hidden="true">*</span></label>
+              <select id="store-select">
+                <option value="">Selecione a loja...</option>
+                <option value="Shopee">Shopee</option>
+                <option value="Amazon">Amazon</option>
+                <option value="Mercado Livre">Mercado Livre</option>
+                <option value="Instagram Shop">Instagram Shop</option>
+              </select>
+            </div>
+            <button id="add-links" class="button button--primary" type="button">Adicionar link(s)</button>
+          </div>
+          <p id="form-error" class="form-error" role="alert" hidden></p>
+        </div>
+
+        <div class="queue-heading">
+          <div>
+            <h3>Produtos da promoção</h3>
+            <p>Preencha os dados manualmente enquanto as APIs não estão conectadas.</p>
+          </div>
+          <button id="clear-all" class="button button--quiet" type="button" disabled>Limpar tudo</button>
+        </div>
+        <div id="product-list" class="product-list">
+          <p id="empty-queue" class="empty-queue">Adicione links para começar. Você pode incluir até 30 produtos.</p>
+        </div>
+
+        <div class="template-panel">
+          <div class="template-panel__heading">
+            <label for="template-select">Template</label>
+            <select id="template-select">
+              <option value="standard">Padrão Divulga ⭐</option>
+              <option value="short">Oferta curta</option>
+              <option value="custom">Personalizado</option>
+            </select>
+          </div>
+          <label for="template-content">Mensagem modelo</label>
+          <textarea id="template-content" rows="8" aria-describedby="template-help"></textarea>
+          <p id="template-help" class="field-help">
+            Campos disponíveis: {{title}}, {{sku}}, {{currency_symbol}}, {{original_price}}, {{price}}, {{link}} e {{store}}.
+            Código e preço anterior podem ficar em branco.
+          </p>
+        </div>
+
+        <div class="generate-row">
+          <p>As mensagens são geradas apenas neste navegador e não são publicadas automaticamente.</p>
+          <button id="generate-promotions" class="button button--primary" type="button" disabled>
+            Gerar 0 promoção(ões)
+          </button>
+        </div>
+      </section>
+
+      <section id="results-section" class="results-section" aria-labelledby="results-title" hidden>
+        <div class="results-section__heading">
+          <div>
+            <p class="promo-eyebrow">PRONTO PARA COMPARTILHAR</p>
+            <h2 id="results-title">Promoções geradas</h2>
+          </div>
+          <p id="results-status" role="status" aria-live="polite"></p>
+        </div>
+        <div id="results-list" class="results-list"></div>
+      </section>
+
+      <section class="telegram-card" aria-labelledby="telegram-title">
+        <div class="telegram-card__copy">
+          <p class="promo-eyebrow">TELEGRAM</p>
+          <h2 id="telegram-title">Use seu bot</h2>
+          <p>
+            Abra o <strong>@SMPSocialMediaPessoalbot</strong>. O vínculo automático, o recebimento de links e a sincronização
+            com esta página ainda dependem da configuração do bot e do webhook no Worker.
+          </p>
+        </div>
+        <a
+          class="button button--outline"
+          href="https://t.me/SMPSocialMediaPessoalbot?start=promocoes"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Abrir bot no Telegram</a>
+      </section>
+
+      <footer class="promo-footer">
+        <span>Automações Comerciais Integradas</span>
+        <a href="../grupo-vip-b/">Grupo VIP — Conexão Cliente</a>
+      </footer>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

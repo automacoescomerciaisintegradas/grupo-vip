@@ -1,12 +1,13 @@
 # Sistema visual — Grupo VIP Conexão Cliente
 
-Este guia documenta a identidade da rota `grupo-vip-b/`, voltada a convidar visitantes para o Grupo VIP — Conexão Cliente no WhatsApp. A página principal da raiz (`index.html`) ainda tem uma identidade ACI diferente; não misture os dois temas sem uma decisão explícita de marca.
+Este guia documenta a identidade da rota `grupo-vip-b/`, voltada a convidar visitantes para o Grupo VIP — Conexão Cliente no WhatsApp, e da ferramenta `promocoes/`, que prepara mensagens de ofertas. A página principal da raiz (`index.html`) ainda tem uma identidade ACI diferente; não misture os dois temas sem uma decisão explícita de marca.
 
 ## Direção visual da rota
 
 - Superfícies claras, quentes e editoriais para uma experiência acolhedora.
 - Verde como cor primária dos CTAs e dos estados relacionados ao WhatsApp.
 - Cartão de conteúdo centralizado e mobile-first, com largura máxima de 560 px.
+- A ferramenta `promocoes/` pode usar uma área de trabalho mais larga, mantendo as mesmas cores, tipografia, superfícies e estados de foco.
 - Tipografia Archivo para títulos e Figtree para textos corridos.
 - Ícones SVG inline e ilustrações vetoriais locais para evitar dependência de imagens externas.
 
