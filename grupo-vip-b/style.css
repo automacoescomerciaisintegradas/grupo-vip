@@ -419,6 +419,23 @@ a {
   line-height: 1.4;
 }
 
+.vip-cat-card__links {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+}
+
+.vip-cat-card__links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--green-ink);
+  font-size: 13px;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* ---- COMO FUNCIONA EM 3 PASSOS (PRD-06) ---- */
 .vip-steps-sec {
   padding: 34px 22px;
